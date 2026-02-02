@@ -1,4 +1,4 @@
-# Card Games - CLI
+# Table Games - CLI
 
 Console-based Java table games simulator creative project.  
 This is the original, command-line version of the Table Games project which was created first.  
@@ -19,6 +19,7 @@ This project was built to practice:
 - Game logic and state management
 - User input handling in a CLI environment
 - Structuring code for future expansion
+- Backbone for a fullstack website
 
 
 ---
@@ -40,7 +41,6 @@ Card Games/
 
 ## Requirements
 - Java 11 or later installed
-
 
 ## Build & run
 
